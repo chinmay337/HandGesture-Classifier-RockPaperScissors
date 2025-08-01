@@ -1,0 +1,3 @@
+step 1 :-  Mount the drive
+step 2 :-  locate the rockpaper cissor file 
+step 3 :- copy the path of rockpaper scissor in your code
